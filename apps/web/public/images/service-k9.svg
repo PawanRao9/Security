@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="k9Bg" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071C42" />
+      <stop offset="100%" stop-color="#0E336B" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="20" fill="url(#k9Bg)" />
+  <circle cx="400" cy="240" r="195" fill="#19A7A0" fill-opacity="0.1" stroke="#19A7A0" stroke-opacity="0.3" stroke-dasharray="8 6" stroke-width="2" />
+  <!-- K9 Emblem & Detection Radar -->
+  <g transform="translate(150 95)">
+    <!-- Handler -->
+    <ellipse cx="110" cy="65" rx="30" ry="34" fill="#C68B63" />
+    <path d="M76 50C76 28 92 18 110 18C128 18 144 28 144 50H76Z" fill="#041028" stroke="#F5C928" stroke-width="2" />
+    <path d="M56 115H164L178 330H42L56 115Z" fill="#071C42" stroke="#19A7A0" stroke-width="2" />
+    <rect x="85" y="148" width="50" height="16" rx="4" fill="#F5C928" />
+    <!-- Leash -->
+    <path d="M168 235C220 260 250 245 295 215" stroke="#F5C928" stroke-width="4" stroke-linecap="round" />
+    <!-- Trained K9 Silhouette -->
+    <g transform="translate(275 155)">
+      <path d="M40 60L58 15L76 42L95 16L104 52L145 78L240 82C264 82 280 96 286 122L312 168L294 176L266 135L258 180H230L234 128L130 132L118 180H88L92 122L54 102L14 106L6 84L40 60Z" fill="#123D78" stroke="#F5C928" stroke-width="3" stroke-linejoin="round" />
+      <rect x="70" y="75" width="46" height="12" rx="6" fill="#F5C928" />
+      <circle cx="52" cy="66" r="4" fill="#19A7A0" />
+    </g>
+  </g>
+  <rect x="110" y="425" width="580" height="14" rx="7" fill="#19A7A0" fill-opacity="0.35" />
+</svg>

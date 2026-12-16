@@ -1,0 +1,90 @@
+{
+  "title": "ଗ୍ରାହକ ପୋର୍ଟାଲ୍",
+  "welcome": "ସ୍ୱାଗତ, {{name}}",
+  "subtitle": "ଆପଣଙ୍କ ସୁରକ୍ଷା ବୁକିଂ, କୋଟେସନ୍, ପେମେଣ୍ଟ, ଇନଭଏସ୍ ଏବଂ ସହାୟତା ଅନୁରୋଧ ପରିଚାଳନା କରନ୍ତୁ।",
+  "nav": {
+    "dashboard": "ଡ୍ୟାଶବୋର୍ଡ",
+    "profile": "ମୋ ପ୍ରୋଫାଇଲ୍",
+    "editProfile": "ପ୍ରୋଫାଇଲ୍ ସମ୍ପାଦନା",
+    "addresses": "ମୋ ଠିକଣା",
+    "services": "ସେବା ଦେଖନ୍ତୁ",
+    "requestQuote": "କୋଟେସନ୍ ଅନୁରୋଧ",
+    "bookService": "ନୂଆ ବୁକିଂ କରନ୍ତୁ",
+    "bookings": "ବୁକିଂ ଇତିହାସ",
+    "payments": "ପେମେଣ୍ଟ ଇତିହାସ",
+    "invoices": "ଇନଭଏସ୍",
+    "preferences": "ସଂରକ୍ଷିତ ପସନ୍ଦ",
+    "notifications": "ବିଜ୍ଞପ୍ତି",
+    "support": "ସହାୟତା ଟିକେଟ୍",
+    "reviews": "ସମୀକ୍ଷା ଓ ରେଟିଂ",
+    "settings": "ଆକାଉଣ୍ଟ ସେଟିଂସ୍",
+    "logout": "ସାଇନ୍ ଆଉଟ୍"
+  },
+  "auth": {
+    "loginTitle": "SAFETRUE ରେ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ",
+    "registerTitle": "ନୂଆ ଗ୍ରାହକ ଆକାଉଣ୍ଟ ଖୋଲନ୍ତୁ",
+    "forgotTitle": "ପାସୱାର୍ଡ ରିସେଟ୍ କରନ୍ତୁ",
+    "email": "ଇମେଲ୍ ଠିକଣା",
+    "password": "ପାସୱାର୍ଡ",
+    "fullName": "ସମ୍ପୂର୍ଣ୍ଣ ନାମ",
+    "phone": "ମୋବାଇଲ୍ ନମ୍ବର (୧୦ ଅଙ୍କ)",
+    "signIn": "ସାଇନ୍ ଇନ୍",
+    "register": "ଆକାଉଣ୍ଟ ଖୋଲନ୍ତୁ",
+    "forgotLink": "ପାସୱାର୍ଡ ଭୁଲିଗଲେ?",
+    "noAccount": "SAFETRUE ରେ ନୂଆ?",
+    "hasAccount": "ଆଗରୁ ଆକାଉଣ୍ଟ ଅଛି କି?"
+  },
+  "dashboard": {
+    "activeBookings": "ସକ୍ରିୟ ବୁକିଂ",
+    "pendingQuotes": "ବାକି ଥିବା କୋଟେସନ୍",
+    "recentPayments": "ସାମ୍ପ୍ରତିକ ପେମେଣ୍ଟ",
+    "outstandingInvoices": "ଜାରି ହୋଇଥିବା ଇନଭଏସ୍",
+    "quickBooking": "ନୂଆ ବୁକିଂ କରନ୍ତୁ",
+    "supportAccess": "ସହାୟତା ସହ ଯୋଗାଯୋଗ"
+  },
+  "booking": {
+    "reference": "ବୁକିଂ ରେଫରେନ୍ସ",
+    "status": "ସ୍ଥିତି",
+    "timeline": "ବୁକିଂ ଟାଇମଲାଇନ୍",
+    "createTitle": "ସୁରକ୍ଷା କିମ୍ବା ମାନବସମ୍ବଳ ସେବା ବୁକ୍ କରନ୍ତୁ",
+    "personnelCount": "କର୍ମଚାରୀ ସଂଖ୍ୟା",
+    "cameraCount": "କ୍ୟାମେରା ସଂଖ୍ୟା",
+    "qualifications": "ଯୋଗ୍ୟତା / ପ୍ରମାଣପତ୍ର",
+    "location": "ସେବା ସ୍ଥାନ",
+    "startDate": "ଆରମ୍ଭ ତାରିଖ",
+    "duration": "ଆନୁମାନିକ ଅବଧି",
+    "shift": "ଶିଫ୍ଟ ଆବଶ୍ୟକତା",
+    "requirements": "ବିସ୍ତୃତ ଆବଶ୍ୟକତା",
+    "instructions": "ବିଶେଷ ନିର୍ଦ୍ଦେଶ",
+    "requestModification": "ପରିବର୍ତ୍ତନ ଅନୁରୋଧ",
+    "cancelBooking": "ବୁକିଂ ବାତିଲ୍"
+  },
+  "quotation": {
+    "title": "କୋଟେସନ୍ ବିବରଣୀ",
+    "baseAmount": "ମୂଳ ମୂଲ୍ୟ",
+    "serviceCharges": "ସେବା ଶୁଳ୍କ",
+    "tax": "ଜିଏସଟି / କର",
+    "discount": "ରିହାତି",
+    "total": "ମୋଟ ଦେୟ",
+    "validUntil": "ବୈଧତା ତାରିଖ",
+    "terms": "ନିୟମ ଓ ସର୍ତ୍ତାବଳୀ",
+    "accept": "କୋଟେସନ୍ ଗ୍ରହଣ କରନ୍ତୁ",
+    "reject": "ପ୍ରତ୍ୟାଖ୍ୟାନ",
+    "modify": "ସଂଶୋଧନ ଅନୁରୋଧ",
+    "proceedToPay": "ପେମେଣ୍ଟକୁ ଯାଆନ୍ତୁ"
+  },
+  "payment": {
+    "payNow": "ସୁରକ୍ଷିତ ପେମେଣ୍ଟ (Razorpay)",
+    "sandboxNotice": "ସ୍ୟାଣ୍ଡବକ୍ସ ମୋଡ୍: କୌଣସି ପ୍ରକୃତ ଟଙ୍କା କଟିବ ନାହିଁ।",
+    "downloadPdf": "PDF ରସିଦ ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+    "requestRefund": "ରିଫଣ୍ଡ ଅନୁରୋଧ",
+    "method": "ପେମେଣ୍ଟ ମାଧ୍ୟମ",
+    "amount": "ରାଶି",
+    "status": "ପେମେଣ୍ଟ ସ୍ଥିତି"
+  },
+  "notifications": {
+    "markAllRead": "ସବୁ ପଢ଼ା ହୋଇଛି ଚିହ୍ନଟ କରନ୍ତୁ",
+    "markRead": "ପଢ଼ା ହୋଇଛି",
+    "unreadCount": "{{count}} ଅପଠିତ"
+  }
+}

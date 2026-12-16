@@ -1,0 +1,46 @@
+{
+  "pageTitle": "Contact SAFETRUE Security & Consultancy",
+  "pageSubtitle": "Reach our operations and consultancy team in Charampa, Bhadrak, Odisha for service inquiries, site surveys, or custom quotations.",
+  "formTitle": "Send an Inquiry",
+  "formSubtitle": "Complete the form below and our team will respond promptly.",
+  "fields": {
+    "fullName": "Full Name",
+    "phone": "Mobile Number (10 digits)",
+    "email": "Email Address (Optional)",
+    "organization": "Company / Institution Name",
+    "category": "Inquiry Category",
+    "serviceSlug": "Service of Interest",
+    "city": "Site City / District",
+    "message": "Your Requirement or Message",
+    "location": "Site Location",
+    "industry": "Industry Sector",
+    "personnelCount": "Estimated Personnel / Cameras (Optional)",
+    "shiftRequirement": "Shift Coverage"
+  },
+  "categories": {
+    "general": "General Inquiry",
+    "quotation": "Request a Quotation",
+    "security_audit": "Site Security Audit",
+    "complaint": "Service Feedback / Escalation",
+    "partnership": "Business Partnership",
+    "careers": "Recruitment Inquiry"
+  },
+  "shifts": {
+    "24x7": "24/7 Round-the-Clock",
+    "day": "Day Shift Only",
+    "night": "Night Shift Only",
+    "custom": "Custom Schedule"
+  },
+  "directChannels": {
+    "title": "Direct Contact Channels",
+    "phonesLabel": "Phone Lines",
+    "whatsappLabel": "WhatsApp Support",
+    "whatsappAction": "Start WhatsApp Chat",
+    "addressLabel": "Office Address",
+    "emailLabel": "Official Email",
+    "emailUnconfirmed": "Configured via Admin Panel (reach us directly by phone or WhatsApp)",
+    "hoursLabel": "Office Hours",
+    "hoursUnconfirmed": "Confirmed upon appointment — call 9205535973 / 8260543220 for immediate assistance"
+  },
+  "mapTitle": "Charampa, Bhadrak, Odisha Location Map"
+}

@@ -1,0 +1,42 @@
+:root {
+  --st-navy: #071C42;
+  --st-blue: #123D78;
+  --st-yellow: #F5C928;
+  --st-bg: #F7FAFF;
+  --st-white: #FFFFFF;
+  --st-teal: #19A7A0;
+  --st-shadow-card: 0 8px 30px -12px rgba(7, 28, 66, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--st-bg);
+  color: #0F172A;
+  font-family: 'Inter', 'Noto Sans', 'Noto Sans Oriya', 'Noto Sans Devanagari', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Noto Sans', 'Noto Sans Oriya', 'Noto Sans Devanagari', system-ui, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #123d78;
+}

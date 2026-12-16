@@ -1,0 +1,44 @@
+{
+  "name": "safetrue-enterprise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SAFETRUE Security & Consultancy Pvt. Ltd. — Enterprise Web Platform Monorepo",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "node infrastructure/scripts/dev-all.mjs",
+    "dev:web": "npm --workspace=@safetrue/web run dev",
+    "dev:admin": "npm --workspace=@safetrue/admin run dev",
+    "dev:employee": "npm --workspace=@safetrue/employee run dev",
+    "dev:gateway": "npm --workspace=@safetrue/api-gateway run dev",
+    "build": "npm run build:web && npm run build:admin && npm run build:employee",
+    "build:web": "npm --workspace=@safetrue/web run build",
+    "build:admin": "npm --workspace=@safetrue/admin run build",
+    "build:employee": "npm --workspace=@safetrue/employee run build",
+    "lint": "npm run lint:backend && npm run lint:frontend",
+    "lint:backend": "eslint apps/api-gateway/src services packages/config/src packages/shared/src packages/validation/src",
+    "lint:frontend": "npm --workspace=@safetrue/web run lint && npm --workspace=@safetrue/admin run lint && npm --workspace=@safetrue/employee run lint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "docker:up": "docker compose up --build -d",
+    "docker:down": "docker compose down"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "eslint": "^9.18.0",
+    "globals": "^15.14.0",
+    "supertest": "^7.0.0",
+    "vitest": "^3.0.5"
+  },
+  "overrides": {
+    "@babel/core": "7.26.10",
+    "@babel/helpers": "7.26.10",
+    "rollup": "npm:@rollup/wasm-node@^4.34.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

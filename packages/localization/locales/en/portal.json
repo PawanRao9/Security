@@ -1,0 +1,90 @@
+{
+  "title": "Customer Portal",
+  "welcome": "Welcome back, {{name}}",
+  "subtitle": "Manage your security bookings, quotations, payments, invoices, and support requests.",
+  "nav": {
+    "dashboard": "Dashboard",
+    "profile": "My Profile",
+    "editProfile": "Edit Profile",
+    "addresses": "My Addresses",
+    "services": "Browse Services",
+    "requestQuote": "Request a Quote",
+    "bookService": "Create Booking",
+    "bookings": "Booking History",
+    "payments": "Payment History",
+    "invoices": "Invoices",
+    "preferences": "Saved Preferences",
+    "notifications": "Notifications",
+    "support": "Support Tickets",
+    "reviews": "Reviews & Ratings",
+    "settings": "Account Settings",
+    "logout": "Sign Out"
+  },
+  "auth": {
+    "loginTitle": "Sign In to SAFETRUE",
+    "registerTitle": "Create Customer Account",
+    "forgotTitle": "Reset Your Password",
+    "email": "Email Address",
+    "password": "Password",
+    "fullName": "Full Name",
+    "phone": "Mobile Number (10 digits)",
+    "signIn": "Sign In",
+    "register": "Create Account",
+    "forgotLink": "Forgot Password?",
+    "noAccount": "New to SAFETRUE?",
+    "hasAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "activeBookings": "Active Bookings",
+    "pendingQuotes": "Pending Quotations",
+    "recentPayments": "Recent Payments",
+    "outstandingInvoices": "Invoices Issued",
+    "quickBooking": "Create New Booking",
+    "supportAccess": "Contact Support"
+  },
+  "booking": {
+    "reference": "Booking Reference",
+    "status": "Status",
+    "timeline": "Booking Timeline",
+    "createTitle": "Book a Security or Manpower Service",
+    "personnelCount": "Number of Personnel",
+    "cameraCount": "Number of Cameras",
+    "qualifications": "Qualifications / Certifications",
+    "location": "Service Location",
+    "startDate": "Start Date",
+    "duration": "Expected Duration",
+    "shift": "Shift Requirement",
+    "requirements": "Detailed Requirements",
+    "instructions": "Special Instructions",
+    "requestModification": "Request Modification",
+    "cancelBooking": "Cancel Booking"
+  },
+  "quotation": {
+    "title": "Quotation Details",
+    "baseAmount": "Base Amount",
+    "serviceCharges": "Service Charges",
+    "tax": "GST / Tax",
+    "discount": "Discount",
+    "total": "Total Payable",
+    "validUntil": "Valid Until",
+    "terms": "Terms & Conditions",
+    "accept": "Accept Quotation",
+    "reject": "Reject",
+    "modify": "Request Revision",
+    "proceedToPay": "Proceed to Payment"
+  },
+  "payment": {
+    "payNow": "Pay Securely (Razorpay)",
+    "sandboxNotice": "Sandbox Mode: No real funds are charged. Payment finality is verified via server-side signature and webhook reconciliation.",
+    "downloadPdf": "Download PDF Receipt",
+    "requestRefund": "Request Refund",
+    "method": "Payment Method",
+    "amount": "Amount",
+    "status": "Payment Status"
+  },
+  "notifications": {
+    "markAllRead": "Mark all as read",
+    "markRead": "Mark read",
+    "unreadCount": "{{count}} unread"
+  }
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="sgBg" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071C42" />
+      <stop offset="100%" stop-color="#123D78" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="20" fill="url(#sgBg)" />
+  <circle cx="640" cy="120" r="140" fill="#19A7A0" fill-opacity="0.14" />
+  <!-- Access Gate & Lobby Desk -->
+  <rect x="70" y="340" width="660" height="110" rx="12" fill="#0D2C62" stroke="#19A7A0" stroke-opacity="0.4" />
+  <rect x="110" y="130" width="180" height="210" rx="10" fill="#0A224E" stroke="#F5C928" stroke-opacity="0.45" stroke-width="2" />
+  <rect x="135" y="155" width="130" height="80" rx="6" fill="#19A7A0" fill-opacity="0.2" stroke="#19A7A0" />
+  <path d="M175 195L192 212L225 178" stroke="#F5C928" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Guard Officer Figure -->
+  <g transform="translate(360 110)">
+    <ellipse cx="110" cy="70" rx="34" ry="38" fill="#C68B63" />
+    <path d="M72 52C72 30 89 20 110 20C131 20 148 30 148 52H72Z" fill="#041028" stroke="#F5C928" stroke-width="2" />
+    <circle cx="110" cy="36" r="6" fill="#F5C928" />
+    <path d="M55 125C35 130 22 150 18 185L12 290H208L202 185C198 150 185 130 165 125L110 150L55 125Z" fill="#071C42" stroke="#19A7A0" stroke-width="2" />
+    <polygon points="90,125 110,175 130,125" fill="#FFFFFF" />
+    <rect x="38" y="132" width="28" height="8" rx="4" fill="#F5C928" />
+    <rect x="154" y="132" width="28" height="8" rx="4" fill="#F5C928" />
+    <path d="M150 175L168 181V194C168 204 160 212 150 216C140 212 132 204 132 194V181L150 175Z" fill="#F5C928" />
+  </g>
+  <!-- Visitor Register Pad -->
+  <rect x="520" y="310" width="150" height="90" rx="10" fill="#F7FAFF" />
+  <rect x="538" y="330" width="114" height="10" rx="4" fill="#123D78" />
+  <rect x="538" y="352" width="84" height="8" rx="4" fill="#19A7A0" />
+  <rect x="538" y="370" width="96" height="8" rx="4" fill="#CBD5E1" />
+</svg>

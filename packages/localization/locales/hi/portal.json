@@ -1,0 +1,90 @@
+{
+  "title": "ग्राहक पोर्टल",
+  "welcome": "स्वागत है, {{name}}",
+  "subtitle": "अपनी सुरक्षा बुकिंग, कोटेशन, भुगतान, इनवॉइस और सहायता अनुरोध प्रबंधित करें।",
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "profile": "मेरी प्रोफ़ाइल",
+    "editProfile": "प्रोफ़ाइल संपादित करें",
+    "addresses": "मेरे पते",
+    "services": "सेवाएं देखें",
+    "requestQuote": "कोटेशन मांगें",
+    "bookService": "नई बुकिंग करें",
+    "bookings": "बुकिंग इतिहास",
+    "payments": "भुगतान इतिहास",
+    "invoices": "इनवॉइस",
+    "preferences": "सहेजी गई प्राथमिकताएं",
+    "notifications": "सूचनाएं",
+    "support": "सहायता टिकट",
+    "reviews": "समीक्षा एवं रेटिंग",
+    "settings": "खाता सेटिंग्स",
+    "logout": "साइन आउट"
+  },
+  "auth": {
+    "loginTitle": "SAFETRUE में साइन इन करें",
+    "registerTitle": "नया ग्राहक खाता बनाएं",
+    "forgotTitle": "पासवर्ड रीसेट करें",
+    "email": "ईमेल पता",
+    "password": "पासवर्ड",
+    "fullName": "पूरा नाम",
+    "phone": "मोबाइल नंबर (10 अंक)",
+    "signIn": "साइन इन करें",
+    "register": "खाता बनाएं",
+    "forgotLink": "पासवर्ड भूल गए?",
+    "noAccount": "SAFETRUE पर नए हैं?",
+    "hasAccount": "क्या पहले से खाता है?"
+  },
+  "dashboard": {
+    "activeBookings": "सक्रिय बुकिंग",
+    "pendingQuotes": "लंबित कोटेशन",
+    "recentPayments": "हाल के भुगतान",
+    "outstandingInvoices": "जारी इनवॉइस",
+    "quickBooking": "नई बुकिंग करें",
+    "supportAccess": "सहायता से संपर्क करें"
+  },
+  "booking": {
+    "reference": "बुकिंग संदर्भ",
+    "status": "स्थिति",
+    "timeline": "बुकिंग टाइमलाइन",
+    "createTitle": "सुरक्षा या जनशक्ति सेवा बुक करें",
+    "personnelCount": "कर्मियों की संख्या",
+    "cameraCount": "कैमरों की संख्या",
+    "qualifications": "योग्यता / प्रमाणपत्र",
+    "location": "सेवा स्थान",
+    "startDate": "प्रारंभ तिथि",
+    "duration": "अनुमानित अवधि",
+    "shift": "शिफ्ट आवश्यकता",
+    "requirements": "विस्तृत आवश्यकताएं",
+    "instructions": "विशेष निर्देश",
+    "requestModification": "संशोधन अनुरोध",
+    "cancelBooking": "बुकिंग रद्द करें"
+  },
+  "quotation": {
+    "title": "कोटेशन विवरण",
+    "baseAmount": "मूल राशि",
+    "serviceCharges": "सेवा शुल्क",
+    "tax": "जीएसटी / कर",
+    "discount": "छूट",
+    "total": "कुल देय राशि",
+    "validUntil": "वैधता तिथि",
+    "terms": "नियम एवं शर्तें",
+    "accept": "कोटेशन स्वीकार करें",
+    "reject": "अस्वीकार करें",
+    "modify": "संशोधन मांगें",
+    "proceedToPay": "भुगतान के लिए आगे बढ़ें"
+  },
+  "payment": {
+    "payNow": "सुरक्षित भुगतान (Razorpay)",
+    "sandboxNotice": "सैंडबॉक्स मोड: कोई वास्तविक शुल्क नहीं लिया जाएगा।",
+    "downloadPdf": "PDF रसीद डाउनलोड करें",
+    "requestRefund": "रिफंड अनुरोध",
+    "method": "भुगतान माध्यम",
+    "amount": "राशि",
+    "status": "भुगतान स्थिति"
+  },
+  "notifications": {
+    "markAllRead": "सभी को पढ़ा हुआ चिह्नित करें",
+    "markRead": "पढ़ा हुआ",
+    "unreadCount": "{{count}} अपठित"
+  }
+}

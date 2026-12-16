@@ -1,0 +1,28 @@
+FROM node:22-alpine
+
+ARG SERVICE_PATH=apps/api-gateway
+WORKDIR /app
+
+# Copy workspace manifests first for layer caching
+COPY package.json ./
+COPY packages/config/package.json ./packages/config/
+COPY packages/shared/package.json ./packages/shared/
+COPY packages/validation/package.json ./packages/validation/
+COPY apps/api-gateway/package.json ./apps/api-gateway/
+COPY services/auth-service/package.json ./services/auth-service/
+COPY services/user-service/package.json ./services/user-service/
+COPY services/service-catalog-service/package.json ./services/service-catalog-service/
+COPY services/booking-service/package.json ./services/booking-service/
+COPY services/notification-service/package.json ./services/notification-service/
+
+RUN npm install --omit=dev --ignore-scripts
+
+COPY packages/config ./packages/config
+COPY packages/shared ./packages/shared
+COPY packages/validation ./packages/validation
+COPY ${SERVICE_PATH} ./${SERVICE_PATH}
+
+ENV NODE_ENV=production
+WORKDIR /app/${SERVICE_PATH}
+
+CMD ["node", "src/server.js"]

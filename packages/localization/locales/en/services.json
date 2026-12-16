@@ -1,0 +1,103 @@
+{
+  "pageTitle": "Our Security & Manpower Services",
+  "pageSubtitle": "Integrated protection, surveillance technology, and verified workforce solutions tailored to your premises.",
+  "filterAll": "All Services",
+  "searchPlaceholder": "Search services, capabilities, or industries...",
+  "featuresTitle": "Key Service Features",
+  "benefitsTitle": "Operational Benefits",
+  "industriesTitle": "Industries Served",
+  "inquireCta": "Inquire About This Service",
+  "quoteCta": "Request Quotation",
+  "items": {
+    "security-guard-services": {
+      "title": "Security Guard Services",
+      "shortDescription": "Uniformed, disciplined, and background-verified security guards for round-the-clock access control, patrolling, and asset protection.",
+      "description": "Our Security Guard Services deliver trained static guards, shift supervisors, gatekeepers, and mobile patrol teams equipped with clear post orders and disciplined escalation protocols. Whether securing corporate headquarters, hospitals, educational campuses, or residential complexes, SAFETRUE personnel maintain vigilance without disrupting daily operations.",
+      "features": [
+        "24/7 rotational shift deployment & gate access management",
+        "Visitor, vehicle, and material movement register discipline",
+        "Uniformed corporate-grade & industrial security personnel",
+        "Emergency response readiness & incident log reporting",
+        "Regular supervisory checks and attendance verification"
+      ],
+      "benefits": [
+        "Visible deterrence against unauthorized entry and theft",
+        "Calm, courteous reception and visitor guidance",
+        "Reduced operational risk across day and night shifts",
+        "Accountable escalation during medical or safety incidents"
+      ]
+    },
+    "cctv-installation-surveillance": {
+      "title": "CCTV Installation & Surveillance",
+      "shortDescription": "End-to-end HD & IP CCTV system design, installation, NVR configuration, blind-spot audits, and proactive maintenance.",
+      "description": "SAFETRUE engineers end-to-end electronic surveillance networks built for clarity, uptime, and evidence integrity. From perimeter thermal/night-vision cameras and multi-floor indoor domes to centralized monitoring rooms and remote viewing configuration, our technical team ensures zero critical blind spots.",
+      "features": [
+        "Site survey & blind-spot mapping before cabling",
+        "HD, IP, PTZ, and low-light/night-vision camera installation",
+        "Centralized NVR/DVR storage & backup power planning",
+        "Authorized mobile and control-room remote viewing setup",
+        "Preventive maintenance and health-check contracts"
+      ],
+      "benefits": [
+        "Continuous visual coverage across wide perimeters",
+        "Clear incident audit trails for compliance and investigations",
+        "Lower blind-spot exposure at gates, warehouses, and lobbies",
+        "Seamless pairing with on-site security guard patrols"
+      ]
+    },
+    "manpower-supply": {
+      "title": "Skilled & Unskilled Manpower Supply",
+      "shortDescription": "Verified, reliable workforce staffing for facility support, industrial helpers, office attendants, technicians, and operational teams.",
+      "description": "Businesses and institutions depend on dependable personnel to keep facilities running smoothly. SAFETRUE provides screened skilled and unskilled manpower—including facility helpers, warehouse assistants, housekeeping support, office attendants, and technical support staff—matched to your shift schedule and workplace standards.",
+      "features": [
+        "Structured screening and identity verification prior to placement",
+        "Skilled technical assistants and semi-skilled/unskilled helpers",
+        "Flexible single-shift, multi-shift, and seasonal staffing",
+        "Replacement continuity to minimize operational downtime",
+        "Dedicated coordination point for attendance and grievances"
+      ],
+      "benefits": [
+        "Faster workforce mobilization without recruitment overhead",
+        "Consistent workplace discipline and safety compliance",
+        "Scalable staffing as facility demand grows",
+        "Single trusted partner for security and support manpower"
+      ]
+    },
+    "dog-squad-services": {
+      "title": "Dog Squad Services",
+      "shortDescription": "Trained K9 detection and patrol dog units with certified handlers for high-security campuses, industrial perimeters, and public events.",
+      "description": "Our Dog Squad (K9) Services provide heightened deterrence, perimeter sweeping, and specialized detection support for high-footfall venues, VIP events, warehouses, and expansive industrial facilities. Every K9 unit operates alongside a dedicated, trained handler following strict welfare, safety, and operational protocols.",
+      "features": [
+        "Trained patrol and detection canines paired with dedicated handlers",
+        "Perimeter sweeps for large industrial, institutional, and event venues",
+        "Crowd-line deterrence and entry-point screening support",
+        "Structured canine care, conditioning, and handler discipline",
+        "Coordinated integration with ground security teams"
+      ],
+      "benefits": [
+        "High psychological deterrence against intrusion and smuggling",
+        "Rapid sweeping of large yards, parking zones, and event grounds",
+        "Enhanced confidence for organizers of public and corporate gatherings",
+        "Reliable support in low-visibility or sprawling perimeters"
+      ]
+    },
+    "advanced-security-solutions": {
+      "title": "Advanced Security Solutions",
+      "shortDescription": "Integrated biometric access control, RFID barriers, visitor management, perimeter intrusion systems, and risk consultancy.",
+      "description": "Designed for modern enterprises and high-compliance facilities, our Advanced Security Solutions unify electronic access control, automated boom barriers, biometric attendance, intrusion alarms, and strategic security consultancy into one cohesive defense architecture.",
+      "features": [
+        "Biometric, RFID card, and turnstile access control integration",
+        "Automated vehicle boom barriers & ANPR readiness",
+        "Perimeter intrusion detection & alarm response workflows",
+        "Enterprise security audits, SOP drafting, and risk consultancy",
+        "Command-desk integration combining physical and digital security"
+      ],
+      "benefits": [
+        "Granular zone-based access control for sensitive areas",
+        "Digitized entry logs and audit-ready security reporting",
+        "Modernized protection suited to smart campuses and offices",
+        "Unified vendor accountability from design to maintenance"
+      ]
+    }
+  }
+}

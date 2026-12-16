@@ -1,0 +1,14 @@
+{
+  "name": "@safetrue/localization",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./locales/*": "./locales/*"
+  },
+  "dependencies": {
+    "i18next": "^24.2.2",
+    "react-i18next": "^15.4.0"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "badge": "SAFETRUE Security & Consultancy Pvt. Ltd.",
+    "headline": "Complete Security & Manpower Solutions for a Safer Tomorrow.",
+    "subheadline": "Disciplined guarding, intelligent CCTV surveillance, verified manpower supply, K9 dog squad units, and enterprise security consultancy headquartered in Charampa, Bhadrak, Odisha.",
+    "primaryCta": "Explore Services",
+    "secondaryCta": "Request a Quote",
+    "trustPill1": "Trained & Vetted Personnel",
+    "trustPill2": "24/7 Operational Oversight",
+    "trustPill3": "Integrated Tech & Manpower"
+  },
+  "intro": {
+    "eyebrow": "Who We Are",
+    "title": "Modern Security Operations Built on Accountability",
+    "body": "SAFETRUE Security & Consultancy Pvt. Ltd. bridges disciplined on-ground protection with modern surveillance technology. From residential communities and educational institutions to hospitals, industrial plants, and commercial hubs across Odisha, we design security programs tailored to real site risks.",
+    "cta": "About Our Company"
+  },
+  "featuredServices": {
+    "eyebrow": "Core Capabilities",
+    "title": "Comprehensive Security & Workforce Services",
+    "subtitle": "Five specialized divisions engineered to protect people, premises, assets, and operational continuity."
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose SAFETRUE",
+    "title": "Discipline, Verification & Rapid Responsiveness",
+    "subtitle": "Every deployment follows structured screening, clear post orders, and active supervisory oversight.",
+    "points": [
+      {
+        "title": "Structured Background Verification",
+        "description": "Identity, address, and reference checks aligned with client compliance and institutional safety requirements."
+      },
+      {
+        "title": "Supervisory Field Audits",
+        "description": "Scheduled and surprise site inspections to maintain uniform standards, logbook accuracy, and shift readiness."
+      },
+      {
+        "title": "Technology-Integrated Protection",
+        "description": "Seamless integration between physical guarding, HD/IP CCTV surveillance, biometric access, and incident escalation."
+      },
+      {
+        "title": "Tailored Risk Consultancy",
+        "description": "Site-specific vulnerability assessments before deployment so coverage matches actual operational threats."
+      }
+    ]
+  },
+  "operationalHighlights": {
+    "eyebrow": "Operational Readiness",
+    "title": "Verified Service Pillars",
+    "subtitle": "Only verified organizational metrics are published here; additional certified milestones are managed via the Admin Portal.",
+    "pillars": [
+      {
+        "title": "5 Core Service Divisions",
+        "description": "Physical guarding, CCTV surveillance, manpower supply, K9 dog squads, and advanced security systems."
+      },
+      {
+        "title": "10+ Industry Sectors",
+        "description": "Dedicated protocols for healthcare, education, corporate, hospitality, industrial, and residential sites."
+      },
+      {
+        "title": "Direct Response Lines",
+        "description": "Reach our Charampa, Bhadrak operations desk directly on 9205535973 or 8260543220."
+      },
+      {
+        "title": "Multi-Language Access",
+        "description": "Accessible client communication in English, Odia, and Hindi across Odisha and India."
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "How Our Services Work",
+    "title": "A Clear Four-Step Deployment Process",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Consultation & Site Inquiry",
+        "description": "Share your premises type, shift expectations, and operational priorities by phone or our online quote form."
+      },
+      {
+        "step": "02",
+        "title": "Risk & Vulnerability Assessment",
+        "description": "Our consultancy team evaluates entry points, blind spots, manpower needs, and electronic surveillance gaps."
+      },
+      {
+        "step": "03",
+        "title": "Tailored Proposal & Mobilization",
+        "description": "Receive a transparent deployment blueprint covering post orders, equipment specifications, and staffing."
+      },
+      {
+        "step": "04",
+        "title": "Deployment & Continuous Monitoring",
+        "description": "Trained personnel and surveillance systems go live with ongoing supervision, reporting, and client feedback."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Industries We Serve",
+    "title": "Sector-Specific Security Frameworks",
+    "subtitle": "Protocols adapted for schools, hospitals, corporate offices, industrial units, hospitality, and public venues."
+  },
+  "testimonials": {
+    "eyebrow": "Client Trust",
+    "title": "Verified Customer Testimonials",
+    "emptyTitle": "Verified Testimonials Published Upon Client Consent",
+    "emptyBody": "SAFETRUE publishes only genuine, client-verified reviews. Authorized administrators can publish approved client feedback from the Admin Portal, or you may request direct client references during consultation.",
+    "requestReference": "Request Client References"
+  },
+  "faq": {
+    "eyebrow": "Common Questions",
+    "title": "Frequently Asked Questions",
+    "viewAll": "View All FAQs"
+  },
+  "cta": {
+    "title": "Need Reliable Security or Verified Manpower?",
+    "subtitle": "Speak directly with SAFETRUE Security & Consultancy Pvt. Ltd. in Charampa, Bhadrak for a structured site assessment and quotation.",
+    "primary": "Request a Quote",
+    "secondary": "Call 9205535973"
+  }
+}

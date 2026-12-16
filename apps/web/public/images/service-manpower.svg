@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="mpBg" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071C42" />
+      <stop offset="100%" stop-color="#15468A" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="20" fill="url(#mpBg)" />
+  <!-- Industrial & Facility Backdrop -->
+  <rect x="65" y="95" width="670" height="320" rx="16" fill="#0A224E" stroke="#19A7A0" stroke-opacity="0.3" />
+  <g stroke="#19A7A0" stroke-opacity="0.15">
+    <line x1="65" y1="180" x2="735" y2="180" />
+    <line x1="65" y1="265" x2="735" y2="265" />
+  </g>
+  <!-- Team Member Left (Technician) -->
+  <g transform="translate(135 160)">
+    <circle cx="70" cy="48" r="28" fill="#C68B63" />
+    <path d="M40 42C40 22 54 12 70 12C86 12 100 22 100 42H40Z" fill="#F5C928" />
+    <path d="M25 92H115L125 235H15L25 92Z" fill="#123D78" stroke="#19A7A0" stroke-width="2" />
+    <rect x="35" y="125" width="70" height="55" rx="6" fill="#F5C928" fill-opacity="0.9" />
+  </g>
+  <!-- Team Member Center (Supervisor) -->
+  <g transform="translate(325 135)">
+    <circle cx="75" cy="50" r="32" fill="#B87D56" />
+    <path d="M44 40C44 20 58 10 75 10C92 10 106 20 106 40H44Z" fill="#071C42" stroke="#F5C928" stroke-width="2" />
+    <path d="M25 98H125L135 260H15L25 98Z" fill="#071C42" stroke="#F5C928" stroke-width="2" />
+    <rect x="48" y="135" width="54" height="72" rx="6" fill="#F7FAFF" />
+    <path d="M62 162L72 172L92 150" stroke="#19A7A0" stroke-width="4" stroke-linecap="round" />
+  </g>
+  <!-- Team Member Right (Facility Staff) -->
+  <g transform="translate(520 160)">
+    <circle cx="70" cy="48" r="28" fill="#C68B63" />
+    <path d="M40 42C40 22 54 12 70 12C86 12 100 22 100 42H40Z" fill="#19A7A0" />
+    <path d="M25 92H115L125 235H15L25 92Z" fill="#123D78" stroke="#19A7A0" stroke-width="2" />
+    <rect x="35" y="125" width="70" height="55" rx="6" fill="#19A7A0" fill-opacity="0.85" />
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+{
+  "brand": {
+    "name": "SAFETRUE Security & Consultancy Pvt. Ltd.",
+    "shortName": "SAFETRUE",
+    "tagline": "Your Trust, Our Responsibility.",
+    "location": "Charampa, Bhadrak, Odisha, 756101, India"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "industries": "Industries",
+    "whyUs": "Why Choose Us",
+    "team": "Our Team",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "careers": "Careers",
+    "faqs": "FAQs",
+    "contact": "Contact Us",
+    "requestQuote": "Request a Quote",
+    "exploreServices": "Explore Services",
+    "callNow": "Call Now",
+    "menu": "Menu",
+    "close": "Close",
+    "company": "Company",
+    "resources": "Resources"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "or": "ଓଡ଼ିଆ (Odia)",
+    "hi": "हिन्दी (Hindi)"
+  },
+  "actions": {
+    "submit": "Submit",
+    "sending": "Sending...",
+    "learnMore": "Learn More",
+    "viewDetails": "View Details",
+    "applyNow": "Apply Now",
+    "backToTop": "Back to top",
+    "whatsappChat": "Chat on WhatsApp",
+    "searchPlaceholder": "Search...",
+    "resetFilters": "Reset Filters",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "retry": "Try Again"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No recent notifications.",
+    "quoteSubmitted": "Your quotation request has been submitted. Our team will contact you shortly.",
+    "contactSubmitted": "Thank you for contacting SAFETRUE. Your inquiry has been logged.",
+    "applicationSubmitted": "Your job application has been received successfully.",
+    "submitError": "Unable to complete your request right now. Please call us directly or try again."
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidPhone": "Enter a valid 10-digit Indian mobile number",
+    "invalidEmail": "Enter a valid email address",
+    "minLength": "Please enter at least {{count}} characters"
+  },
+  "states": {
+    "loading": "Loading information...",
+    "emptyTitle": "No items available",
+    "errorTitle": "Unable to load data",
+    "errorDescription": "We encountered a temporary issue loading this section."
+  },
+  "footer": {
+    "description": "Delivering disciplined security guard services, CCTV surveillance, verified manpower supply, K9 dog squad operations, and advanced security consultancy from Bhadrak, Odisha.",
+    "quickLinks": "Quick Links",
+    "serviceLinks": "Core Services",
+    "legalLinks": "Legal & Policies",
+    "contactInfo": "Head Office",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "refund": "Refund & Cancellation Policy",
+    "maintenance": "System Status",
+    "rights": "© {{year}} SAFETRUE Security & Consultancy Pvt. Ltd. All rights reserved.",
+    "unconfirmedNote": "Additional credentials, office hours & email can be configured by authorized administrators."
+  },
+  "legal": {
+    "reviewNotice": "Authoritative legal policies are maintained in English to preserve contractual accuracy. Summary navigation and headings are localized; please review the English clauses before entering a formal service agreement."
+  },
+  "pages": {
+    "notFoundTitle": "Page Not Found",
+    "notFoundDescription": "The page you are looking for may have moved or does not exist.",
+    "backHome": "Return to Home",
+    "maintenanceTitle": "Scheduled Platform Maintenance",
+    "maintenanceDescription": "The SAFETRUE online portal is undergoing scheduled upgrades. Our 24/7 security operations desk remains reachable by phone."
+  }
+}
