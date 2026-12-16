@@ -12,6 +12,7 @@ import {
   BookingsAndQuotesPage,
   InquiriesPage,
   PaymentsAndInvoicesPage,
+  UserSubmissionsPage,
 } from './pages/CommercialPages.jsx';
 import {
   CareersAndSupportPage,
@@ -124,6 +125,7 @@ function AppRoot() {
                 <Route path="/scheduling" element={<SchedulingPage />} />
                 <Route path="/bookings" element={<BookingsAndQuotesPage />} />
                 <Route path="/inquiries" element={<InquiriesPage />} />
+                <Route path="/user-submissions" element={<UserSubmissionsPage />} />
                 <Route path="/payments" element={<PaymentsAndInvoicesPage />} />
                 <Route path="/analytics" element={<BiAnalyticsPage />} />
                 <Route path="/services-cms" element={<ServicesAndCmsPage />} />

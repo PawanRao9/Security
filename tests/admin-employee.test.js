@@ -2,6 +2,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import mongoose from 'mongoose';
 import request from 'supertest';
 import { signAccessToken } from '../packages/shared/src/auth.js';
+import { createAuthApp, bootstrapSubmissionsAdminUser } from '../services/auth-service/src/app.js';
 import { createUserApp } from '../services/user-service/src/app.js';
 import { createBookingApp } from '../services/booking-service/src/app.js';
 import { createNotificationApp } from '../services/notification-service/src/app.js';
@@ -187,5 +188,45 @@ describe('Phase 3 Admin, Employee Portal, Scheduling Conflict & Analytics', () =
         sendEmail: true,
       });
     expect(broadcast.status).toBe(201);
+  });
+
+  it('restricts /admin/user-submissions to admin panel roles and supports dedicated submissions admin user', async () => {
+    const authApp = createAuthApp({ jwtSecret: JWT_SECRET }).app;
+    await bootstrapSubmissionsAdminUser();
+
+    const loginRes = await request(authApp).post('/login').send({
+      email: process.env.SUBMISSIONS_ADMIN_EMAIL || 'submissions.admin@safetrue.local',
+      password: process.env.SUBMISSIONS_ADMIN_PASSWORD || 'Safetrue@Submissions2026',
+    });
+    expect(loginRes.status).toBe(200);
+    expect(loginRes.body.data.user.role).toBe('ADMIN');
+    const submissionsToken = loginRes.body.data.accessToken;
+
+    // Submit user inquiry
+    const inqRes = await request(bookingApp).post('/inquiries').send({
+      fullName: 'Portal Submitter',
+      phone: '9205535973',
+      category: 'quotation',
+      message: 'Need 2 guards for night shift.',
+    });
+    expect(inqRes.status).toBe(201);
+
+    // Unauthenticated must fail (401)
+    const unauth = await request(bookingApp).get('/admin/user-submissions');
+    expect(unauth.status).toBe(401);
+
+    // Customer role must fail (403)
+    const custDenied = await request(bookingApp)
+      .get('/admin/user-submissions')
+      .set('authorization', `Bearer ${customerToken}`);
+    expect(custDenied.status).toBe(403);
+
+    // Submissions admin can access user-provided data only
+    const allowed = await request(bookingApp)
+      .get('/admin/user-submissions')
+      .set('authorization', `Bearer ${submissionsToken}`);
+    expect(allowed.status).toBe(200);
+    expect(allowed.body.data.inquiries.length).toBeGreaterThanOrEqual(1);
+    expect(allowed.body.data.inquiries[0].adminNotes).toBeUndefined();
   });
 });

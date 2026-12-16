@@ -103,6 +103,8 @@ export const adminApi = {
 
   // Inquiries, Bookings, Quotations
   getInquiries: (token) => adminFetch('/inquiries', token),
+  getUserSubmissions: (token, type = '') =>
+    adminFetch(`/admin/user-submissions${type ? `?type=${encodeURIComponent(type)}` : ''}`, token),
   updateInquiry: (token, id, body) =>
     adminFetch(`/inquiries/${id}`, token, { method: 'PATCH', body: JSON.stringify(body) }),
   getQuotes: (token) => adminFetch('/quotes', token),

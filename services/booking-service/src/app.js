@@ -1316,6 +1316,76 @@ export function createBookingApp(overrides = {}) {
     })
   );
 
+  app.get(
+    '/admin/user-submissions',
+    requireAuth(config.jwtSecret),
+    requireRole('ADMIN', 'SUPER_ADMIN', 'MANAGER', 'FINANCE_MANAGER', 'SUPPORT_AGENT'),
+    asyncHandler(async (req, res) => {
+      const limit = Math.min(200, Math.max(1, Number(req.query.limit || 50)));
+      const type = req.query.type ? String(req.query.type).toLowerCase() : null;
+
+      const [inquiries, quotes, applications, bookings, tickets] = await Promise.all([
+        !type || type === 'inquiries'
+          ? ContactInquiry.find()
+              .select('referenceCode fullName phone email organization category serviceSlug city message preferredLanguage createdAt')
+              .sort({ createdAt: -1 })
+              .limit(limit)
+              .lean()
+          : [],
+        !type || type === 'quotes'
+          ? QuoteBooking.find()
+              .select('referenceCode fullName phone email organization serviceSlug industry location personnelCount shiftRequirement notes createdAt')
+              .sort({ createdAt: -1 })
+              .limit(limit)
+              .lean()
+          : [],
+        !type || type === 'applications'
+          ? JobApplication.find()
+              .select('referenceCode fullName phone email positionId positionTitle experienceYears location notes createdAt')
+              .sort({ createdAt: -1 })
+              .limit(limit)
+              .lean()
+          : [],
+        !type || type === 'bookings'
+          ? ServiceBooking.find()
+              .select('referenceCode customerName customerEmail serviceSlug serviceCategory location shiftRequirement personnelCount expectedDuration notes createdAt')
+              .sort({ createdAt: -1 })
+              .limit(limit)
+              .lean()
+          : [],
+        !type || type === 'tickets'
+          ? SupportTicket.find()
+              .select('ticketNumber customerName customerEmail category priority subject messages createdAt')
+              .sort({ createdAt: -1 })
+              .limit(limit)
+              .lean()
+          : [],
+      ]);
+
+      const sanitizedTickets = tickets.map((t) => ({
+        ...t,
+        messages: Array.isArray(t.messages)
+          ? t.messages.filter((m) => String(m.senderRole || '').toUpperCase() === 'CUSTOMER')
+          : [],
+      }));
+
+      sendSuccess(res, {
+        counts: {
+          inquiries: inquiries.length,
+          quotes: quotes.length,
+          applications: applications.length,
+          bookings: bookings.length,
+          tickets: sanitizedTickets.length,
+        },
+        inquiries,
+        quotes,
+        applications,
+        bookings,
+        tickets: sanitizedTickets,
+      });
+    })
+  );
+
   app.use(notFoundHandler);
   app.use(createErrorHandler(logger));
 

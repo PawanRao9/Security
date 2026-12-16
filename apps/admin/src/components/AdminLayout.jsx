@@ -37,6 +37,7 @@ export function AdminLayout() {
     { to: '/scheduling', label: 'Duty & Shifts', icon: CalendarClock, show: can('shifts:manage') },
     { to: '/bookings', label: 'Bookings & Quotes', icon: FileCheck2, show: can('bookings:read_all') },
     { to: '/inquiries', label: 'Inquiries', icon: Inbox, show: can('bookings:read_all') },
+    { to: '/user-submissions', label: 'User Submissions', icon: FileCheck2, show: can('bookings:read_all') },
     { to: '/payments', label: 'Payments & Refunds', icon: CreditCard, show: can('payments:read_all') },
     { to: '/analytics', label: 'BI Analytics', icon: BarChart3, show: can('analytics:read') },
     { to: '/services-cms', label: 'Services & CMS', icon: Layers, show: can('services:manage') || can('cms:manage') },

@@ -593,3 +593,20 @@ export async function bootstrapAdminUser(logger) {
     logger?.info('admin_bootstrap_created', { email });
   }
 }
+
+export async function bootstrapSubmissionsAdminUser(logger) {
+  const email = process.env.SUBMISSIONS_ADMIN_EMAIL || 'submissions.admin@safetrue.local';
+  const password = process.env.SUBMISSIONS_ADMIN_PASSWORD || 'Safetrue@Submissions2026';
+  const existing = await AuthUser.findOne({ email: email.toLowerCase() });
+  if (!existing) {
+    const passwordHash = await bcrypt.hash(password, 10);
+    await AuthUser.create({
+      fullName: 'SAFETRUE Submissions Admin',
+      email: email.toLowerCase(),
+      passwordHash,
+      role: 'ADMIN',
+      isEmailVerified: true,
+    });
+    logger?.info('submissions_admin_bootstrap_created', { email });
+  }
+}

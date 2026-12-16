@@ -166,6 +166,103 @@ export function InquiriesPage() {
   );
 }
 
+export function UserSubmissionsPage() {
+  const token = useAdminAuthStore((s) => s.token);
+  const { data } = useQuery({
+    queryKey: ['admin-user-submissions'],
+    queryFn: () => adminApi.getUserSubmissions(token),
+  });
+
+  const tabs = [
+    {
+      id: 'inquiries',
+      label: `Inquiries (${data?.counts?.inquiries ?? 0})`,
+      content: (
+        <Table
+          data={data?.inquiries || []}
+          emptyTitle="No user inquiries"
+          columns={[
+            { key: 'referenceCode', header: 'Ref' },
+            { key: 'fullName', header: 'Name' },
+            { key: 'phone', header: 'Phone' },
+            { key: 'email', header: 'Email' },
+            { key: 'category', header: 'Category' },
+            { key: 'serviceSlug', header: 'Service' },
+            { key: 'message', header: 'Message' },
+          ]}
+        />
+      ),
+    },
+    {
+      id: 'quotes',
+      label: `Quotes (${data?.counts?.quotes ?? 0})`,
+      content: (
+        <Table
+          data={data?.quotes || []}
+          emptyTitle="No quote requests"
+          columns={[
+            { key: 'referenceCode', header: 'Ref' },
+            { key: 'fullName', header: 'Name' },
+            { key: 'phone', header: 'Phone' },
+            { key: 'organization', header: 'Organization' },
+            { key: 'serviceSlug', header: 'Service' },
+            { key: 'industry', header: 'Industry' },
+            { key: 'location', header: 'Location' },
+          ]}
+        />
+      ),
+    },
+    {
+      id: 'applications',
+      label: `Applications (${data?.counts?.applications ?? 0})`,
+      content: (
+        <Table
+          data={data?.applications || []}
+          emptyTitle="No job applications"
+          columns={[
+            { key: 'referenceCode', header: 'Ref' },
+            { key: 'fullName', header: 'Name' },
+            { key: 'phone', header: 'Phone' },
+            { key: 'positionTitle', header: 'Position' },
+            { key: 'experienceYears', header: 'Experience' },
+            { key: 'location', header: 'Location' },
+          ]}
+        />
+      ),
+    },
+    {
+      id: 'bookings',
+      label: `Bookings (${data?.counts?.bookings ?? 0})`,
+      content: (
+        <Table
+          data={data?.bookings || []}
+          emptyTitle="No user bookings"
+          columns={[
+            { key: 'referenceCode', header: 'Ref' },
+            { key: 'customerName', header: 'Customer' },
+            { key: 'customerEmail', header: 'Email' },
+            { key: 'serviceSlug', header: 'Service' },
+            { key: 'location', header: 'Location' },
+            { key: 'shiftRequirement', header: 'Shift' },
+          ]}
+        />
+      ),
+    },
+  ];
+
+  return (
+    <div className="space-y-5">
+      <div>
+        <h1 className="font-display text-2xl font-extrabold text-[#071C42]">User Submissions (Admin Only)</h1>
+        <p className="text-xs text-slate-500 mt-1">
+          Dedicated feed containing only data submitted by users via /api/v1/admin/user-submissions
+        </p>
+      </div>
+      <Tabs tabs={tabs} defaultTab="inquiries" />
+    </div>
+  );
+}
+
 export function PaymentsAndInvoicesPage() {
   const token = useAdminAuthStore((s) => s.token);
   const qc = useQueryClient();

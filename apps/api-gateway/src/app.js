@@ -174,6 +174,7 @@ export function createGatewayApp(overrides = {}) {
   app.use('/api/v1/admin/shifts', forwardTo(config.services.bookings, '/api/v1'));
   app.use('/api/v1/admin/attendance', forwardTo(config.services.bookings, '/api/v1'));
   app.use('/api/v1/admin/leaves', forwardTo(config.services.bookings, '/api/v1'));
+  app.use('/api/v1/admin/user-submissions', forwardTo(config.services.bookings, '/api/v1'));
 
   app.use('/api/v1/payments/my', forwardTo(config.services.payments, '/api/v1'));
   app.use('/api/v1/payments', forwardTo(config.services.payments, '/api/v1/payments'));
